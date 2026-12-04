@@ -1,4 +1,4 @@
-## Interface: 120007
+## Interface: 120107
 ## Title: StopAnnoyingMe
 ## Version: @project-version@
 ## Author: Nick Stuer
